@@ -151,7 +151,7 @@ def order_agent(query: str, order_id: str, history: list) -> tuple:
         f"Previous Conversation:{history_text}\n"
         f"Customer query: {query}\n"
         f"Order ID: {order_id}\n"
-        f"Today's date: 25 July"
+        f"Today's date: 16 July"
     )
 
     messages = [
